@@ -1,0 +1,113 @@
+body {
+    font-family: 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    line-height: 1.6;
+    background-color: rgba(238, 232, 226, 0.1);
+    color: #000000;
+}
+.header {
+    background-color: rgba(155, 170, 170, 0.3);
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+.navbar-brand {
+    font-size: 25px;
+    font-weight: bold;
+    padding-left: 10px;
+}
+.nav-link {
+    font-size: 18px;
+    color: rgb(133, 24, 206);
+}
+.ben .baslik {
+    font-size: 30px;
+    font-weight: bold;
+}
+p {
+    font-size: 20px;
+}
+#personalinfo {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+#personalinfo h3{
+    padding-bottom: 20px;
+}
+h2 {
+    padding-top: 30px;
+    padding-bottom: 15px;
+    font-weight: bold;
+}
+#experience .row .company {
+    padding-bottom: 50px;
+}
+.vertical-line {
+    border-left: 2px dotted rgb(155, 170, 170);
+    height: 100%;
+}
+@media (max-width: 767.98px) {
+    .row {
+        position: relative;
+    }
+    .vertical-line {
+        border-left: 2px dotted rgb(155, 170, 170);
+        height: 91%;
+        left: 7px;
+        position: absolute;
+        margin-top: 22px;
+    }
+    .bi-circle-fill {
+        position: absolute;
+        left: 0;
+    }
+    .col-12 h3, .col-12 p {
+        padding-left: 20px;
+    }
+}
+.footer {
+    bottom: 0;
+    width: 100%;
+    height: 60px;
+    background-color: rgba(155, 170, 170, 0.3);
+    margin-top: 50px;
+}        
+.footer .navbar-brand {
+    margin: 0 auto;
+    font-size: 20px;
+    color: rgb(133, 24, 206);
+}
+#allthedeeds {
+    max-width: 1200px;
+}
+.vertical-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 10px;
+}
+.line {
+    border-top: 2px dotted rgb(155, 170, 170);
+    width: 100%; 
+    margin: 0;
+    margin-left: 5px;
+}
+.bi {
+    color: rgb(133, 24, 206);
+}
+#personalinfo {
+    background-color: rgba(155, 170, 170, 0.3);
+    border-radius: 30px;
+}
+#allthedeeds ul {
+    list-style: none;
+}
+#allthedeeds ul li:before {
+    content: '✓ ';
+    color:rgb(133, 24, 206);
+}
+.progress-bar {
+    background-color: rgb(133, 24, 206);
+}
+#projects iframe {
+    margin-bottom: 50px;
+}
